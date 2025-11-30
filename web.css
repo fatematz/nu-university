@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bg {
+    /* background-color: rgba(136, 132, 132, 0.233); */
+    background: url(./background.png) repeat center;
+}
+
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.heading {
+    /* align-items: center; */
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(22, 22, 61);
+    border-radius: 0 0 20px 20px;
+    min-height: 140px;
+}
+
+.clearfix {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.heading .logo {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.heading img {
+    width: 70px;
+    margin-left: 20px;
+}
+
+.head {
+    margin-left: 10px;
+
+}
+.head h1 {
+    margin-bottom: 5px;
+    font-size: 40px;
+    color: white;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bold;
+}
+
+.head h3 {
+    margin-bottom: 5px;
+    font-size: 25px;
+    color: white;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bold;
+}
+
+.menu ul {
+    display: flex;
+    background: #347c17;
+    padding: 4px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-right: 20px;
+    align-items: center;
+    gap: 10px;
+    color: white;
+
+}
+
+.new {
+    border-right: solid 1px white;
+    padding: 5px;
+}
+
+.menu li {
+    list-style: none;
+    color: white;
+}
+
+.main {
+    background-color: #347c17;
+    border-radius: 7px;
+}
+.main ul {
+    display: flex;
+    padding: 9px;
+    /* gap: 40px; */
+    justify-content: space-evenly;
+}
+
+
+
+.main li {
+    list-style: none;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.main li:hover {
+    color: #50f011;
+}
+
+.body-bg {
+    background-color: white;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    overflow: hidden;
+}
+
+.main-2 {
+    background-color: #d9d9d9;
+    border-radius: 7px;
+}
+
+.main-2 ul {
+    display: flex;
+    padding: 9px;
+    justify-content: space-evenly;
+
+}
+
+.main-2 li {
+    list-style: none;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: center;
+    border-left: solid 1px green;
+    border-right: solid 1px green;
+    padding: 15px;
+}
+
+.main-2 li:hover {
+    background-color: white;
+
+}
+
+.main-3 {
+    background: linear-gradient(#00cec9, #dfe6e9);
+    width: 960px;
+    margin-left: 10px;
+    border-radius: 3px;
+
+}
+
+.main-3 h1 {
+    text-align: center;
+}
+
+
+
+/* Body Content */
+
+/* Left Side */
+.Applicant-1 {
+    width: 200px;
+}
+
+.Applicant-1 img {
+    max-width: 100%;
+    border: 1px solid #666;
+    padding: 4px;
+    margin-bottom: 10px;
+}
+
+.third-case {
+    padding: 20px;
+}
+
+.Applicant-1 h3 {
+    font-size: 20px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #666;
+    color: #666;
+}
+
+.from-content h2 {
+    border: 1px solid green;
+    padding: 5px;
+    margin-bottom: 10px;
+    color: red;
+}
+
+.float-left {
+    float: left;
+}
+
+/* Middle Side */
+.Applicant-2 {
+    width: 400px;
+    padding: 0 30px;
+}
+
+.applicant-2-list {
+    margin-bottom: 20px;
+}
+
+.applicant-2-list h2 {
+    border-bottom: 1px solid #666;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.applicant-2-list li {
+    list-style: none;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: system-ui;
+    color: #1eb1b1;
+    margin-bottom: 5px;
+}
+
+.applicant-2-list li a {
+    font-weight: 700;
+    font-family: inherit;
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Right Side */
+.Applicant-3 {
+    width: 300px;
+}
+
+.Applicant-3 h3 {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #666;
+}
+
+.Applicant-3 table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.Applicant-3 th,
+
+.Applicant-3 td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+.Applicant-3 th {
+    background-color: #b7eef1;
+}
+
+
+/* Footer */
+footer.footer {
+    background: linear-gradient(to bottom,  rgba(32,64,182,1) 0%,rgba(19,38,121,1) 100%,rgba(24,45,130,1) 100%,rgba(18,27,92,1) 100%);
+    text-align: right;
+    color: #fff;
+    padding: 10px;
+}
